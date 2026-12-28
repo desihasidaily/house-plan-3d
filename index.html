@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>House Plan 3D — Turn Your House Map Photo or PDF into a 3D Model</title>
+<meta name="description" content="Upload your house plan photo or PDF, trace rooms, set exact dimensions, doors, windows and floors, and see your home in interactive 3D. Free screenshot. Download the 3D model (GLB/OBJ) for ₹100.">
+<meta name="keywords" content="house plan 3d, floor plan to 3d, house map 3d model, 2d plan to 3d, home design 3d, naksha 3d model">
+<link rel="canonical" href="https://desihasidaily.github.io/house-plan-3d/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="House Plan 3D — Your House Map in 3D">
+<meta property="og:description" content="Upload a house plan photo or PDF, fix room sizes, and walk around your home in 3D. Free to build and screenshot. Model download ₹100.">
+<meta property="og:url" content="https://desihasidaily.github.io/house-plan-3d/">
+<meta property="og:image" content="https://desihasidaily.github.io/house-plan-3d/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 8 95 45H82V92H60V62H40V92H18V45H5Z' fill='%23f59e0b'/%3E%3C/svg%3E">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6674108051456605" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N7T7FJ9ZJ7"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-N7T7FJ9ZJ7');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"House Plan 3D","applicationCategory":"DesignApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"100","priceCurrency":"INR","description":"3D model download (GLB/OBJ). Building, viewing and screenshot are free."},"description":"Turn a house plan photo or PDF into an interactive 3D model with exact room dimensions, doors, windows and floors."}</script>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0f172a;color:#e2e8f0}
+a{color:#fbbf24}header{position:sticky;top:0;z-index:20;background:rgba(15,23,42,.94);backdrop-filter:blur(8px);border-bottom:1px solid #1e293b}
+.nav{max-width:1440px;margin:auto;display:flex;align-items:center;gap:18px;padding:12px 18px}.logo{font-size:22px;font-weight:900;color:#fff}.logo b{color:#f59e0b}.nav nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}.nav nav a{color:#cbd5e1;text-decoration:none;font-weight:650;font-size:14px}
+.hero{max-width:1440px;margin:auto;padding:34px 18px 10px}.hero h1{font-size:clamp(30px,4.6vw,54px);line-height:1.05;margin:0 0 12px;color:#fff}.hero h1 span{color:#f59e0b}.hero p{max-width:850px;font-size:17px;line-height:1.6;color:#cbd5e1}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.badge{background:#1e293b;border:1px solid #334155;border-radius:999px;padding:8px 13px;font-weight:700;font-size:13px}.badge b{color:#fbbf24}
+.layout{max-width:1440px;margin:auto;padding:14px 18px 30px;display:grid;grid-template-columns:390px 1fr;gap:16px;align-items:start}
+.card{background:#111c33;border:1px solid #24334f;border-radius:18px;padding:16px;margin-bottom:16px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.card h2{margin:0 0 6px;font-size:19px;color:#fff}.card h3{margin:16px 0 8px;color:#fff}.sub{color:#94a3b8;font-size:13.5px;line-height:1.55;margin:0 0 12px}
+label{display:block;font-size:12.5px;font-weight:700;color:#cbd5e1;margin:10px 0 5px}input,select,textarea{width:100%;background:#0b1224;color:#fff;border:1px solid #334155;border-radius:10px;padding:10px;font:inherit;font-size:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+button{border:0;border-radius:11px;padding:11px 14px;font:inherit;font-weight:800;cursor:pointer;background:#f59e0b;color:#111827}button:hover{filter:brightness(1.07)}button:disabled{opacity:.55;cursor:wait}
+.btn2{background:#1e293b;color:#e2e8f0;border:1px solid #334155}.btn3{background:#14532d;color:#dcfce7}.btnDanger{background:#7f1d1d;color:#fee2e2}.btnRow{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.btnRow button{flex:1;min-width:118px}
+.drop{border:2px dashed #475569;border-radius:14px;padding:18px;text-align:center;background:#0b1224;cursor:pointer}.drop.drag{border-color:#f59e0b;background:#1c1917}.drop strong{color:#fff}
+#planPreviewWrap{display:none;margin-top:12px}#planPreview{width:100%;max-height:340px;object-fit:contain;background:#fff;border-radius:12px;cursor:crosshair}
+.status{background:#0b1224;border:1px solid #24334f;border-radius:12px;padding:11px 12px;font-size:13.5px;line-height:1.55;color:#cbd5e1;margin-top:12px;white-space:pre-line}
+.roomItem{display:flex;justify-content:space-between;gap:8px;align-items:center;background:#0b1224;border:1px solid #24334f;border-radius:12px;padding:9px 11px;margin:7px 0;cursor:pointer}.roomItem.sel{border-color:#f59e0b;background:#1c1917}.roomItem small{color:#94a3b8;display:block}
+#plan2d{width:100%;height:300px;background:#f8fafc;border-radius:14px;touch-action:none;cursor:grab}
+.viewerCard{position:static}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.toolbar button{padding:9px 12px;font-size:13.5px}
+#view3d{width:100%;height:min(68vh,680px);min-height:440px;border-radius:16px;overflow:hidden;background:linear-gradient(#bae6fd,#e0f2fe);position:relative}#view3d canvas{display:block}
+.hud{position:absolute;left:12px;top:12px;background:rgba(15,23,42,.82);color:#fff;border-radius:12px;padding:9px 12px;font-size:13px;line-height:1.5;pointer-events:none}
+.price{font-size:34px;font-weight:950;color:#fff}.price small{font-size:14px;color:#94a3b8}.lockNote{color:#fbbf24;font-weight:750}
+input[type=range]{padding:0}.check{display:flex;gap:9px;align-items:center;font-size:14px;margin:10px 0}.check input{width:auto}
+section.info{max-width:1100px;margin:auto;padding:20px 18px}section.info h2{color:#fff}section.info p,section.info li{color:#cbd5e1;line-height:1.7}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.step{background:#111c33;border:1px solid #24334f;border-radius:16px;padding:16px}.step b{color:#fbbf24}
+footer{border-top:1px solid #1e293b;padding:26px 18px;text-align:center;color:#94a3b8}
+.adbox{max-width:1100px;margin:10px auto;padding:0 18px;text-align:center;color:#64748b;font-size:12px}
+@media(max-width:980px){.layout{grid-template-columns:1fr}.viewerCard{position:static}#view3d{height:58vh;min-height:390px}}
+</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+</head>
+<body>
+<header><div class="nav"><div class="logo">House Plan <b>3D</b></div><nav><a href="#builder">Builder</a><a href="#how">How it works</a><a href="#price">Price</a><a href="#privacy">Privacy</a></nav></div></header>
+<div class="hero">
+<h1>Your house map, <span>same to same in 3D.</span></h1>
+<p>Upload your house plan photo or PDF. Trace each room on your plan, type the exact size written on the map, add doors, windows and floors — and see your full home in interactive 3D. Building, viewing and screenshot are free.</p>
+<div class="badges"><span class="badge">Photo / PDF upload</span><span class="badge">Exact room sizes in feet or metres</span><span class="badge">Doors + windows + floors</span><span class="badge">Screenshot <b>FREE</b></span><span class="badge">3D model download <b>₹100</b></span></div>
+</div>
+
+<main class="layout" id="builder">
+<div>
+<div class="card">
+<h2>1. Upload your house plan</h2>
+<p class="sub">Photo (JPG/PNG) or PDF of your house map. Your file stays in your browser — it is not uploaded to our server. Then click two opposite corners of a room on the plan to trace it, and fix its exact size below.</p>
+<div class="drop" id="dropZone" role="button" tabindex="0"><strong>Tap to choose plan photo / PDF</strong><br><span style="color:#94a3b8;font-size:13px">or drag and drop the file here</span></div>
+<input type="file" id="planFile" accept="image/*,application/pdf" hidden>
+<div id="planPreviewWrap">
+<img id="planPreview" alt="Your uploaded house plan. Click two opposite corners of a room to trace it.">
+<div class="btnRow"><button type="button" class="btn2" id="calibBtn">1. Set plot corners (2 clicks)</button><button type="button" class="btn2" id="traceBtn">2. Trace a room: click 2 corners</button><button type="button" class="btn2" id="clearPlanBtn">Remove plan</button></div>
+</div>
+<div class="status" id="uploadStatus">No plan uploaded yet. You can also start with the sample house.</div>
+<div class="btnRow"><button type="button" id="sampleBtn">Load sample 2BHK house</button><button type="button" class="btn2" id="blankBtn">Start blank</button></div>
+</div>
+
+<div class="card">
+<h2>2. Plot and floors</h2>
+<div class="grid3">
+<div><label>Plot width</label><input id="plotW" type="number" min="3" max="200" step="0.1" value="30"></div>
+<div><label>Plot depth</label><input id="plotD" type="number" min="3" max="200" step="0.1" value="40"></div>
+<div><label>Unit</label><select id="unit"><option value="ft" selected>Feet</option><option value="m">Metres</option></select></div>
+</div>
+<div class="grid2">
+<div><label>Floors</label><select id="floorCount"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+<div><label>Wall height</label><input id="wallH" type="number" min="2" max="6" step="0.1" value="10"></div>
+</div>
+<label class="check"><input type="checkbox" id="roofOn"> Show roof slab</label>
+<label class="check"><input type="checkbox" id="furnitureOn" checked> Show simple furniture</label>
+<label class="check"><input type="checkbox" id="labelsOn" checked> Show room name labels</label>
+<label>Separate floors (explode view)</label><input id="explode" type="range" min="0" max="3" step="0.1" value="0">
+</div>
+
+<div class="card">
+<h2>3. Rooms</h2>
+<p class="sub">Drag rooms on the 2D plan. Drag the orange corner to resize. Exact numbers can be typed in the room editor.</p>
+<canvas id="plan2d" width="720" height="600"></canvas>
+<div class="grid2"><div><label>Show floor</label><select id="editFloor"><option value="1">Floor 1 (Ground)</option></select></div>
+<div><label>&nbsp;</label><button type="button" id="addRoomBtn" style="width:100%">+ Add room</button></div></div>
+<div id="roomList"></div>
+<h3>Selected room</h3>
+<div class="grid2">
+<div><label>Room name</label><input id="rName" value="Room"></div>
+<div><label>Type</label><select id="rType"><option>Living</option><option>Bedroom</option><option>Kitchen</option><option>Bathroom</option><option>Hall</option><option>Store</option><option>Balcony</option><option>Parking</option><option>Other</option></select></div>
+<div><label>Floor</label><input id="rFloor" type="number" min="1" max="4" step="1" value="1"></div>
+<div><label>Wall colour</label><input id="rColor" type="color" value="#fde68a"></div>
+<div><label>Position X (from left)</label><input id="rX" type="number" step="0.1" value="0"></div>
+<div><label>Position Y (from top)</label><input id="rZ" type="number" step="0.1" value="0"></div>
+<div><label>Room width</label><input id="rW" type="number" min="1" step="0.1" value="10"></div>
+<div><label>Room depth</label><input id="rD" type="number" min="1" step="0.1" value="10"></div>
+<div><label>Doors</label><input id="rDoors" type="number" min="0" max="4" step="1" value="1"></div>
+<div><label>Windows</label><input id="rWindows" type="number" min="0" max="8" step="1" value="2"></div>
+</div>
+<div class="btnRow"><button type="button" class="btn2" id="dupRoomBtn">Duplicate room</button><button type="button" class="btnDanger" id="delRoomBtn">Delete room</button></div>
+<div class="status" id="areaStatus"></div>
+</div>
+
+<div class="card">
+<h2>4. Save your plan</h2>
+<label>Plan name</label><input id="planName" value="My House">
+<div class="btnRow"><button type="button" class="btn3" id="saveBtn">Save in browser</button><button type="button" class="btn2" id="loadBtn">Load saved</button></div>
+<div class="btnRow"><button type="button" class="btn2" id="exportJsonBtn">Download plan file (free)</button><button type="button" class="btn2" id="importJsonBtn">Open plan file</button></div>
+<input type="file" id="jsonFile" accept="application/json,.json" hidden>
+<div class="status" id="saveStatus">Saved plans stay on this device only.</div>
+</div>
+</div>
+
+<div>
+<div class="card viewerCard">
+<h2>Your home in 3D</h2>
+<p class="sub">Drag to rotate. Pinch or scroll to zoom. Two-finger drag to move.</p>
+<div class="toolbar">
+<button type="button" class="btn2" data-cam="iso">3D view</button>
+<button type="button" class="btn2" data-cam="top">Top view</button>
+<button type="button" class="btn2" data-cam="front">Front view</button>
+<button type="button" class="btn2" id="walkBtn">Inside view</button>
+<button type="button" class="btn3" id="shotBtn">Download screenshot — FREE</button>
+</div>
+<div id="view3d"><div class="hud" id="hud">Sample house loaded</div></div>
+<div class="status" id="viewStatus">Tip: match the room sizes with the numbers written on your house map. The 3D model follows your sizes exactly.</div>
+</div>
+
+<div class="card" id="price">
+<h2>Download the 3D model</h2>
+<div class="price">₹100 <small>one model · GLB + OBJ</small></div>
+<p class="sub">Building, editing, viewing and screenshot are free. Pay ₹100 only when you want the 3D model file for Blender, SketchUp, Unity, or to share with your mistri / architect. Finalise your plan first — the unlock is for the exact plan you pay for. If you change the plan after paying, the download locks again for the changed model.</p>
+<label>Your email (for payment record)</label><input id="payEmail" type="email" placeholder="you@example.com" autocomplete="email">
+<div class="btnRow">
+<button type="button" id="payBtn">Pay ₹100 and unlock download</button>
+</div>
+<div class="btnRow">
+<button type="button" class="btn2" id="glbBtn">🔒 Download GLB model</button>
+<button type="button" class="btn2" id="objBtn">🔒 Download OBJ model</button>
+</div>
+<div class="status" id="payStatus"><span class="lockNote">Model download is locked.</span> Payment opens on Razorpay's secure page (UPI / QR / card / netbanking). Never enter your UPI PIN or card details on this page. Payment is verified on our server before download unlocks. If the checkout ever shows “Test Mode”, do not treat it as a real payment.</div>
+</div>
+</div>
+</main>
+
+<div class="adbox">Advertisement<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6674108051456605" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+
+<section class="info" id="how">
+<h2>How it works</h2>
+<div class="steps">
+<div class="step"><b>Step 1 — Upload</b><p>Upload a photo or PDF of your house map (naksha). It stays in your browser.</p></div>
+<div class="step"><b>Step 2 — Trace rooms</b><p>Click two opposite corners of each room on your plan. A room is created at that place.</p></div>
+<div class="step"><b>Step 3 — Exact size</b><p>Type the width and depth written on your map, in feet or metres. Add doors, windows and floors.</p></div>
+<div class="step"><b>Step 4 — See and download</b><p>Rotate your home in 3D, take a free screenshot, and download the GLB/OBJ model for ₹100.</p></div>
+</div>
+<p><b>Honest note:</b> this tool does not magically read every line of a hand-drawn map by itself. You trace the rooms and type the sizes — that is why the 3D model matches your map exactly, instead of guessing wrong sizes. Always confirm final construction sizes with your architect or mistri before building.</p>
+</section>
+
+<section class="info" id="privacy">
+<h2>Privacy, terms and refund</h2>
+<p>Your plan photo/PDF and saved plans stay in your browser on your device. We do not upload your house plan to our server. Google AdSense ads and Google Analytics may use cookies. Payments are processed by Razorpay on its secure page; we never receive your card number, UPI PIN or bank password. Your email, amount and Payment ID may be stored for payment records and support.</p>
+<p>The 3D model is a visual model made from the sizes you enter. It is not a structural, engineering or approval drawing. If payment is taken but the download does not unlock, contact support with your Payment ID and we will unlock it or refund the ₹100 after checking the payment record.</p>
+</section>
+
+<footer>House Plan 3D · Free to build and view · Model download ₹100 · Screenshot free</footer>
+<script type="module">
+import * as THREE from 'three';
+
+const $=id=>document.getElementById(id);
+const FT=0.3048;
+let uid=1;
+const COLORS={Living:'#fde68a',Bedroom:'#bfdbfe',Kitchen:'#bbf7d0',Bathroom:'#a5f3fc',Hall:'#fde68a',Store:'#e7e5e4',Balcony:'#fed7aa',Parking:'#d6d3d1',Other:'#fecdd3'};
+function room(name,type,x,z,w,d,floor=1,doors=1,windows=2){return{id:uid++,name,type,x,z,w,d,floor,doors,windows,color:COLORS[type]||'#fde68a'}}
+let state=null, selectedId=null, traceMode=false, traceFirst=null, unlockedFor=null;
+let calib=null, calibMode=false, calibFirst=null;
+
+function samplePlan(){
+  uid=1;
+  return {name:'Sample 2BHK House',unit:'ft',plotW:30,plotD:40,floors:1,wallH:10,roof:false,furniture:true,labels:true,explode:0,rooms:[
+    room('Living Room','Living',0,0,15,13,1,1,3),
+    room('Bedroom 1','Bedroom',15,0,15,13,1,1,2),
+    room('Kitchen','Kitchen',0,13,11,10,1,1,2),
+    room('Hall','Hall',11,13,9,10,1,2,0),
+    room('Bathroom','Bathroom',20,13,10,7,1,1,1),
+    room('Store','Store',20,20,10,5,1,1,0),
+    room('Bedroom 2','Bedroom',0,23,16,17,1,1,3),
+    room('Balcony','Balcony',16,25,14,15,1,1,0),
+  ]};
+}
+function blankPlan(){uid=1;return{name:'My House',unit:'ft',plotW:30,plotD:40,floors:1,wallH:10,roof:false,furniture:true,labels:true,explode:0,rooms:[room('Living Room','Living',0,0,15,12)]}}
+const unitM=()=>state.unit==='ft'?FT:1;
+const fmt=v=>(Math.round(v*10)/10)+' '+(state.unit==='ft'?'ft':'m');
+function fingerprint(){const s=JSON.stringify({p:[state.plotW,state.plotD,state.unit,state.floors,state.wallH],r:state.rooms.map(r=>[r.name,r.type,r.x,r.z,r.w,r.d,r.floor,r.doors,r.windows])});let h=0;for(let i=0;i<s.length;i++){h=((h<<5)-h+s.charCodeAt(i))|0}return 'hp'+(h>>>0).toString(16)+'_'+s.length}
+function isUnlocked(){return unlockedFor===fingerprint()}
+function refreshLock(){
+  const un=isUnlocked();
+  $('glbBtn').textContent=(un?'⬇ Download GLB model':'🔒 Download GLB model');
+  $('objBtn').textContent=(un?'⬇ Download OBJ model':'🔒 Download OBJ model');
+  if(un)$('payStatus').innerHTML='✅ <b>Download unlocked for this exact plan.</b> GLB and OBJ buttons are open. Keep your Payment ID safe.';
+}
+
+/* ---------- controls sync ---------- */
+function syncControls(){
+  $('planName').value=state.name;$('plotW').value=state.plotW;$('plotD').value=state.plotD;
+  $('unit').value=state.unit;$('floorCount').value=state.floors;$('wallH').value=state.wallH;
+  $('roofOn').checked=state.roof;$('furnitureOn').checked=state.furniture;$('labelsOn').checked=state.labels;
+  $('explode').value=state.explode||0;
+  const ef=$('editFloor');const cur=ef.value||'1';ef.innerHTML='';
+  for(let f=1;f<=state.floors;f++){const o=document.createElement('option');o.value=f;o.textContent='Floor '+f+(f===1?' (Ground)':'');ef.appendChild(o)}
+  ef.value=Math.min(Number(cur)||1,state.floors);
+  if(!state.rooms.find(r=>r.id===selectedId))selectedId=state.rooms[0]?.id??null;
+  syncRoomEditor();renderRoomList();draw2D();build3D();refreshLock();
+}
+function selected(){return state.rooms.find(r=>r.id===selectedId)}
+function syncRoomEditor(){
+  const r=selected();const dis=!r;
+  ['rName','rType','rFloor','rColor','rX','rZ','rW','rD','rDoors','rWindows','dupRoomBtn','delRoomBtn'].forEach(id=>$(id).disabled=dis);
+  if(!r)return;
+  $('rName').value=r.name;$('rType').value=r.type;$('rFloor').value=r.floor;$('rColor').value=r.color;
+  $('rX').value=r.x;$('rZ').value=r.z;$('rW').value=r.w;$('rD').value=r.d;$('rDoors').value=r.doors;$('rWindows').value=r.windows;
+}
+function renderRoomList(){
+  const f=Number($('editFloor').value||1);
+  $('roomList').innerHTML=state.rooms.filter(r=>r.floor===f).map(r=>
+    `<div class="roomItem ${r.id===selectedId?'sel':''}" data-room="${r.id}"><div><b>${escapeHtml(r.name)}</b><small>${r.type} · ${fmt(r.w)} × ${fmt(r.d)} · ${r.doors} door · ${r.windows} window</small></div><span>${Math.round(r.w*r.d)} ${state.unit==='ft'?'sq ft':'sq m'}</span></div>`).join('')||'<p class="sub">No rooms on this floor yet. Add a room or trace one on your plan.</p>';
+  document.querySelectorAll('[data-room]').forEach(el=>el.onclick=()=>{selectedId=Number(el.dataset.room);syncRoomEditor();renderRoomList();draw2D()});
+  const area=state.rooms.reduce((a,r)=>a+r.w*r.d,0);
+  $('areaStatus').textContent=`${state.rooms.length} rooms · ${state.floors} floor(s) · total room area about ${Math.round(area)} ${state.unit==='ft'?'sq ft':'sq m'} · plot ${fmt(state.plotW)} × ${fmt(state.plotD)}`;
+  $('hud').innerHTML=`<b>${escapeHtml(state.name)}</b><br>${state.rooms.length} rooms · ${state.floors} floor(s) · ${fmt(state.plotW)} × ${fmt(state.plotD)}`;
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function changed(){renderRoomList();draw2D();build3D();refreshLock()}
+
+['plotW','plotD','wallH'].forEach(id=>$(id).addEventListener('input',()=>{state[id==='plotW'?'plotW':id==='plotD'?'plotD':'wallH']=Math.max(1,Number($(id).value)||1);changed()}));
+$('unit').addEventListener('change',e=>{
+  const to=e.target.value;if(to===state.unit)return;const k=to==='ft'?1/FT:FT;
+  const cv=v=>Math.round(v*k*10)/10;
+  state.plotW=cv(state.plotW);state.plotD=cv(state.plotD);state.wallH=cv(state.wallH);
+  state.rooms.forEach(r=>{r.x=cv(r.x);r.z=cv(r.z);r.w=cv(r.w);r.d=cv(r.d)});state.unit=to;syncControls();
+});
+$('floorCount').addEventListener('change',e=>{state.floors=Number(e.target.value);state.rooms.forEach(r=>r.floor=Math.min(r.floor,state.floors));syncControls()});
+$('roofOn').addEventListener('change',e=>{state.roof=e.target.checked;build3D()});
+$('furnitureOn').addEventListener('change',e=>{state.furniture=e.target.checked;build3D()});
+$('labelsOn').addEventListener('change',e=>{state.labels=e.target.checked;build3D()});
+$('explode').addEventListener('input',e=>{state.explode=Number(e.target.value);build3D()});
+$('editFloor').addEventListener('change',()=>{const f=Number($('editFloor').value);const r=state.rooms.find(r=>r.floor===f);if(r)selectedId=r.id;syncRoomEditor();renderRoomList();draw2D()});
+$('planName').addEventListener('input',e=>{state.name=e.target.value;renderRoomList()});
+
+const roomFields={rName:['name',v=>v],rType:['type',v=>v],rFloor:['floor',v=>Math.min(state.floors,Math.max(1,Math.round(Number(v)||1)))],rColor:['color',v=>v],rX:['x',v=>Number(v)||0],rZ:['z',v=>Number(v)||0],rW:['w',v=>Math.max(1,Number(v)||1)],rD:['d',v=>Math.max(1,Number(v)||1)],rDoors:['doors',v=>Math.min(4,Math.max(0,Math.round(Number(v)||0)))],rWindows:['windows',v=>Math.min(8,Math.max(0,Math.round(Number(v)||0)))]};
+Object.entries(roomFields).forEach(([id,[key,fn]])=>$(id).addEventListener('input',()=>{const r=selected();if(!r)return;r[key]=fn($(id).value);if(key==='type'&&!r.colorTouched)r.color=COLORS[r.type]||r.color;if(key==='color')r.colorTouched=true;changed()}));
+$('addRoomBtn').onclick=()=>{const f=Number($('editFloor').value||1);const r=room('New Room','Bedroom',0,0,10,10,f);state.rooms.push(r);selectedId=r.id;syncRoomEditor();changed()};
+$('dupRoomBtn').onclick=()=>{const r=selected();if(!r)return;const c={...r,id:uid++,name:r.name+' Copy',x:r.x+2,z:r.z+2};state.rooms.push(c);selectedId=c.id;syncRoomEditor();changed()};
+$('delRoomBtn').onclick=()=>{const r=selected();if(!r)return;state.rooms=state.rooms.filter(x=>x.id!==r.id);selectedId=state.rooms[0]?.id??null;syncRoomEditor();changed()};
+$('sampleBtn').onclick=()=>{state=samplePlan();selectedId=state.rooms[0].id;syncControls();setCam('iso')};
+$('blankBtn').onclick=()=>{state=blankPlan();selectedId=state.rooms[0].id;syncControls()};
+
+/* ---------- 2D plan editor ---------- */
+const c2=$('plan2d'),ctx=c2.getContext('2d');let drag=null;
+function scale2(){return Math.min((c2.width-50)/state.plotW,(c2.height-50)/state.plotD)}
+function draw2D(){
+  if(!state)return;const s=scale2(),ox=25,oy=25;ctx.clearRect(0,0,c2.width,c2.height);
+  ctx.fillStyle='#f8fafc';ctx.fillRect(0,0,c2.width,c2.height);
+  ctx.strokeStyle='#e2e8f0';ctx.lineWidth=1;
+  const step=state.unit==='ft'?5:2;
+  for(let x=0;x<=state.plotW;x+=step){ctx.beginPath();ctx.moveTo(ox+x*s,oy);ctx.lineTo(ox+x*s,oy+state.plotD*s);ctx.stroke()}
+  for(let z=0;z<=state.plotD;z+=step){ctx.beginPath();ctx.moveTo(ox,oy+z*s);ctx.lineTo(ox+state.plotW*s,oy+z*s);ctx.stroke()}
+  ctx.strokeStyle='#334155';ctx.lineWidth=3;ctx.strokeRect(ox,oy,state.plotW*s,state.plotD*s);
+  const f=Number($('editFloor').value||1);
+  state.rooms.filter(r=>r.floor===f).forEach(r=>{
+    ctx.fillStyle=r.color;ctx.globalAlpha=.85;ctx.fillRect(ox+r.x*s,oy+r.z*s,r.w*s,r.d*s);ctx.globalAlpha=1;
+    ctx.strokeStyle=r.id===selectedId?'#d97706':'#475569';ctx.lineWidth=r.id===selectedId?4:2;
+    ctx.strokeRect(ox+r.x*s,oy+r.z*s,r.w*s,r.d*s);
+    ctx.fillStyle='#111827';ctx.font='bold 19px system-ui';ctx.textAlign='center';
+    ctx.fillText(r.name,ox+(r.x+r.w/2)*s,oy+(r.z+r.d/2)*s-4,Math.max(40,r.w*s-8));
+    ctx.font='16px system-ui';ctx.fillText(`${r.w} × ${r.d}`,ox+(r.x+r.w/2)*s,oy+(r.z+r.d/2)*s+20);
+    if(r.id===selectedId){ctx.fillStyle='#d97706';ctx.fillRect(ox+(r.x+r.w)*s-10,oy+(r.z+r.d)*s-10,20,20)}
+  });
+  ctx.fillStyle='#334155';ctx.font='bold 17px system-ui';ctx.textAlign='left';
+  ctx.fillText(`Plot ${state.plotW} × ${state.plotD} ${state.unit} · Floor ${f}`,ox,20);
+}
+function pos2(e){const b=c2.getBoundingClientRect();const s=scale2();return{x:((e.clientX-b.left)*c2.width/b.width-25)/s,z:((e.clientY-b.top)*c2.height/b.height-25)/s}}
+c2.addEventListener('pointerdown',e=>{
+  const p=pos2(e),f=Number($('editFloor').value||1);
+  const rooms=state.rooms.filter(r=>r.floor===f);
+  const sel=selected();
+  if(sel&&sel.floor===f&&Math.abs(p.x-(sel.x+sel.w))<1.2&&Math.abs(p.z-(sel.z+sel.d))<1.2){drag={mode:'resize',id:sel.id};c2.setPointerCapture(e.pointerId);return}
+  const hit=[...rooms].reverse().find(r=>p.x>=r.x&&p.x<=r.x+r.w&&p.z>=r.z&&p.z<=r.z+r.d);
+  if(hit){selectedId=hit.id;drag={mode:'move',id:hit.id,dx:p.x-hit.x,dz:p.z-hit.z};c2.setPointerCapture(e.pointerId);syncRoomEditor();renderRoomList();draw2D()}
+});
+c2.addEventListener('pointermove',e=>{
+  if(!drag)return;const p=pos2(e),r=state.rooms.find(x=>x.id===drag.id);if(!r)return;
+  const snap=v=>Math.round(v*2)/2;
+  if(drag.mode==='move'){r.x=snap(p.x-drag.dx);r.z=snap(p.z-drag.dz)}
+  else{r.w=Math.max(2,snap(p.x-r.x));r.d=Math.max(2,snap(p.z-r.z))}
+  syncRoomEditor();changed();
+});
+c2.addEventListener('pointerup',()=>drag=null);
+
+/* ---------- upload photo / PDF + trace ---------- */
+const drop=$('dropZone'),fileInput=$('planFile');
+drop.onclick=()=>fileInput.click();
+drop.onkeydown=e=>{if(e.key==='Enter'||e.key===' ')fileInput.click()};
+['dragover','dragenter'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('drag')}));
+['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('drag')}));
+drop.addEventListener('drop',e=>{const f=e.dataTransfer.files[0];if(f)handlePlanFile(f)});
+fileInput.addEventListener('change',()=>{if(fileInput.files[0])handlePlanFile(fileInput.files[0])});
+/* Fallback for image-based PDFs (scanned/photo plans) if the PDF reader CDN is unreachable:
+   extracts the first embedded JPEG/raw image page directly in the browser. */
+async function extractPdfImage(buf){
+  const bytes=new Uint8Array(buf);
+  const text=new TextDecoder('latin1').decode(bytes);
+  const re=/\/Subtype\s*\/Image([\s\S]{0,600}?)stream\r?\n/g;let m;
+  while((m=re.exec(text))){
+    const dict=m[1];
+    const w=Number((dict.match(/\/Width\s+(\d+)/)||[])[1]),h=Number((dict.match(/\/Height\s+(\d+)/)||[])[1]);
+    if(!w||!h||w<50||h<50)continue;
+    const start=m.index+m[0].length;
+    const end=text.indexOf('endstream',start);if(end<0)continue;
+    let data=bytes.slice(start,end);
+    while(data.length&&(data[data.length-1]===10||data[data.length-1]===13))data=data.slice(0,-1);
+    if(/DCTDecode/.test(dict)){
+      return await new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;
+        r.readAsDataURL(new Blob([data],{type:'image/jpeg'}))});
+    }
+    if(/FlateDecode/.test(dict)&&window.DecompressionStream){
+      try{
+        const stream=new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate'));
+        const raw=new Uint8Array(await new Response(stream).arrayBuffer());
+        const gray=/DeviceGray/.test(dict),comp=gray?1:3;
+        const cv=document.createElement('canvas');cv.width=w;cv.height=h;
+        const cx=cv.getContext('2d'),img=cx.createImageData(w,h);
+        const rowBytes=w*comp;
+        const hasPredictor=raw.length>=h*(rowBytes+1)&&raw.length<h*rowBytes*1.2&&/Predictor/.test(dict);
+        for(let y=0;y<h;y++){
+          const srcOff=hasPredictor?y*(rowBytes+1)+1:y*rowBytes;
+          for(let x=0;x<w;x++){
+            const si=srcOff+x*comp,di=(y*w+x)*4;
+            img.data[di]=raw[si];img.data[di+1]=gray?raw[si]:raw[si+1];img.data[di+2]=gray?raw[si]:raw[si+2];img.data[di+3]=255;
+          }
+        }
+        cx.putImageData(img,0,0);return cv.toDataURL('image/png');
+      }catch(e){/* try next image */}
+    }
+  }
+  return null;
+}
+async function handlePlanFile(f){
+  $('uploadStatus').textContent='Reading '+f.name+' …';
+  try{
+    let url;
+    if(f.type==='application/pdf'||/\.pdf$/i.test(f.name)){
+      const buf=await f.arrayBuffer();
+      try{
+        if(!window.pdfjsLib){await Promise.race([
+          new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js';sc.onload=res;sc.onerror=rej;document.head.appendChild(sc)}),
+          new Promise((_,rej)=>setTimeout(()=>rej(new Error('timeout')),4000))])}
+        pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js';
+        const pdf=await pdfjsLib.getDocument({data:buf.slice(0)}).promise;
+        const page=await pdf.getPage(1);
+        const vp=page.getViewport({scale:2});
+        const cv=document.createElement('canvas');cv.width=vp.width;cv.height=vp.height;
+        await page.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;
+        url=cv.toDataURL('image/png');
+        $('uploadStatus').textContent=`PDF loaded (${pdf.numPages} page${pdf.numPages>1?'s':''}, showing page 1). Now press “Trace a room” and click two opposite corners of a room on the plan.`;
+      }catch(pdfErr){
+        url=await extractPdfImage(buf);
+        if(!url)throw new Error('This PDF could not be read here. Please upload a photo or screenshot of the plan instead.');
+        $('uploadStatus').textContent='PDF loaded. Now press “Trace a room” and click two opposite corners of a room on the plan.';
+      }
+    }else if(f.type.startsWith('image/')){
+      url=await new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;r.readAsDataURL(f)});
+      $('uploadStatus').textContent='Plan photo loaded. Now press “Trace a room” and click two opposite corners of a room on the plan. Then type its exact size from the map.';
+    }else throw new Error('Please choose a JPG/PNG photo or a PDF file.');
+    $('planPreview').src=url;$('planPreviewWrap').style.display='block';
+    calib=null;calibMode=false;$('calibBtn').textContent='1. Set plot corners (2 clicks)';traceMode=true;traceFirst=null;$('traceBtn').textContent='Tracing ON: click corner 1 of the room';
+  }catch(err){$('uploadStatus').textContent='Could not read this file: '+err.message}
+}
+$('calibBtn').onclick=()=>{calibMode=true;calibFirst=null;traceMode=false;$('calibBtn').textContent='Click plot corner 1 (top-left of outer wall)'};
+$('traceBtn').onclick=()=>{traceMode=!traceMode;traceFirst=null;$('traceBtn').textContent=traceMode?'Tracing ON: click corner 1 of the room':'Trace a room: click 2 corners'};
+$('clearPlanBtn').onclick=()=>{$('planPreviewWrap').style.display='none';$('planPreview').src='';traceMode=false;$('uploadStatus').textContent='Plan removed. Your rooms are still saved below.'};
+$('planPreview').addEventListener('click',e=>{
+  if(!traceMode&&!calibMode)return;
+  const img=e.currentTarget,b=img.getBoundingClientRect();
+  // object-fit: contain letterbox correction
+  const ir=img.naturalWidth/img.naturalHeight,br=b.width/b.height;
+  let w=b.width,h=b.height,ox=0,oy=0;
+  if(ir>br){h=b.width/ir;oy=(b.height-h)/2}else{w=b.height*ir;ox=(b.width-w)/2}
+  const fx=(e.clientX-b.left-ox)/w,fz=(e.clientY-b.top-oy)/h;
+  if(fx<0||fx>1||fz<0||fz>1)return;
+  if(calibMode){
+    if(!calibFirst){calibFirst={fx,fz};$('calibBtn').textContent='Click plot corner 2 (bottom-right of outer wall)';return}
+    calib={x0:Math.min(calibFirst.fx,fx),z0:Math.min(calibFirst.fz,fz),x1:Math.max(calibFirst.fx,fx),z1:Math.max(calibFirst.fz,fz)};
+    calibMode=false;calibFirst=null;$('calibBtn').textContent='Plot corners set ✓ (tap to redo)';
+    $('uploadStatus').textContent='Plot corners set. Now trace each room with 2 corner clicks.';
+    traceMode=true;$('traceBtn').textContent='Tracing ON: click corner 1 of the room';return;
+  }
+  const toPlot=(px,pz)=>calib?{x:(px-calib.x0)/(calib.x1-calib.x0)*state.plotW,z:(pz-calib.z0)/(calib.z1-calib.z0)*state.plotD}:{x:px*state.plotW,z:pz*state.plotD};
+  if(!traceFirst){traceFirst={fx,fz};$('traceBtn').textContent='Now click the opposite corner';return}
+  const pa=toPlot(traceFirst.fx,traceFirst.fz),pb=toPlot(fx,fz);
+  const x=Math.min(pa.x,pb.x),z=Math.min(pa.z,pb.z);
+  const w2=Math.max(2,Math.abs(pb.x-pa.x)),d2=Math.max(2,Math.abs(pb.z-pa.z));
+  const r=room('Room '+(state.rooms.length+1),'Bedroom',Math.round(x*2)/2,Math.round(z*2)/2,Math.round(w2*2)/2,Math.round(d2*2)/2,Number($('editFloor').value||1));
+  state.rooms.push(r);selectedId=r.id;traceFirst=null;
+  $('traceBtn').textContent='Room added. Click corner 1 of next room, or press Trace to stop';
+  $('uploadStatus').textContent=`Room traced: about ${fmt(r.w)} × ${fmt(r.d)}. Now check the size written on your map and type the exact width/depth in the room editor.`;
+  syncRoomEditor();changed();
+});
+
+/* ---------- save / load / json ---------- */
+function downloadBlob(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},800)}
+$('saveBtn').onclick=()=>{state.name=$('planName').value||'My House';localStorage.setItem('housePlan3d:'+state.name,JSON.stringify(state));localStorage.setItem('housePlan3d:last',state.name);$('saveStatus').textContent='Saved “'+state.name+'” in this browser.'};
+$('loadBtn').onclick=()=>{
+  const name=localStorage.getItem('housePlan3d:last');const raw=name&&localStorage.getItem('housePlan3d:'+name);
+  if(!raw){$('saveStatus').textContent='No saved plan found in this browser yet.';return}
+  loadState(JSON.parse(raw));$('saveStatus').textContent='Loaded “'+state.name+'”.';
+};
+$('exportJsonBtn').onclick=()=>downloadBlob(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),(state.name||'house-plan').replace(/[^\w-]+/g,'-')+'.json');
+$('importJsonBtn').onclick=()=>$('jsonFile').click();
+$('jsonFile').addEventListener('change',async()=>{const f=$('jsonFile').files[0];if(!f)return;try{loadState(JSON.parse(await f.text()));$('saveStatus').textContent='Plan file opened: '+state.name}catch(e){$('saveStatus').textContent='This plan file could not be opened.'}});
+function loadState(s){
+  if(!s||!Array.isArray(s.rooms))throw new Error('bad plan');
+  state={...blankPlan(),...s};uid=Math.max(0,...state.rooms.map(r=>r.id||0))+1;
+  state.rooms.forEach(r=>{if(!r.id)r.id=uid++});
+  selectedId=state.rooms[0]?.id??null;syncControls();
+}
+
+
+/* ---------- 3D builder ---------- */
+const holder=$('view3d');
+const scene=new THREE.Scene();scene.background=new THREE.Color(0xbfdbfe);scene.fog=new THREE.Fog(0xdbeafe,60,180);
+const camera=new THREE.PerspectiveCamera(48,1,0.1,500);
+const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+holder.appendChild(renderer.domElement);
+/* Small built-in orbit control (drag rotate, wheel/pinch zoom, right/two-finger pan) */
+class SimpleOrbit{
+  constructor(cam,el){this.camera=cam;this.el=el;this.target=new THREE.Vector3(5,1.5,6);
+    this.theta=.8;this.phi=1.0;this.radius=30;this.pointers=new Map();this.pinch=0;
+    el.style.touchAction='none';
+    el.addEventListener('pointerdown',e=>{el.setPointerCapture(e.pointerId);this.pointers.set(e.pointerId,{x:e.clientX,y:e.clientY,b:e.button})});
+    el.addEventListener('pointermove',e=>{
+      const prev=this.pointers.get(e.pointerId);if(!prev)return;
+      const dx=e.clientX-prev.x,dy=e.clientY-prev.y;this.pointers.set(e.pointerId,{x:e.clientX,y:e.clientY,b:prev.b});
+      if(this.pointers.size===2){
+        const pts=[...this.pointers.values()];const d=Math.hypot(pts[0].x-pts[1].x,pts[0].y-pts[1].y);
+        if(this.pinch)this.radius=THREE.MathUtils.clamp(this.radius*this.pinch/Math.max(d,1),3,160);
+        this.pinch=d;this.pan(dx/2,dy/2);return;
+      }
+      if(prev.b===2||e.shiftKey)this.pan(dx,dy);
+      else{this.theta-=dx*.006;this.phi=THREE.MathUtils.clamp(this.phi-dy*.006,.08,1.52)}
+    });
+    const end=e=>{this.pointers.delete(e.pointerId);if(this.pointers.size<2)this.pinch=0};
+    el.addEventListener('pointerup',end);el.addEventListener('pointercancel',end);
+    el.addEventListener('wheel',e=>{e.preventDefault();this.radius=THREE.MathUtils.clamp(this.radius*(e.deltaY>0?1.1:.9),3,160)},{passive:false});
+    el.addEventListener('contextmenu',e=>e.preventDefault());
+  }
+  pan(dx,dy){const s=this.radius*.0016;const fwd=new THREE.Vector3();this.camera.getWorldDirection(fwd);
+    const right=new THREE.Vector3().crossVectors(fwd,this.camera.up).normalize();
+    const up=new THREE.Vector3().crossVectors(right,fwd).normalize();
+    this.target.addScaledVector(right,-dx*s).addScaledVector(up,dy*s)}
+  syncFromCamera(){const off=this.camera.position.clone().sub(this.target);this.radius=Math.max(off.length(),.1);
+    this.phi=Math.acos(THREE.MathUtils.clamp(off.y/this.radius,-1,1));this.theta=Math.atan2(off.x,off.z)}
+  update(){const sp=Math.sin(this.phi);
+    this.camera.position.set(this.target.x+this.radius*sp*Math.sin(this.theta),
+      this.target.y+this.radius*Math.cos(this.phi),
+      this.target.z+this.radius*sp*Math.cos(this.theta));
+    this.camera.lookAt(this.target)}
+}
+const controls=new SimpleOrbit(camera,renderer.domElement);
+scene.add(new THREE.HemisphereLight(0xffffff,0x86a860,1.05));
+const sun=new THREE.DirectionalLight(0xfff2cc,2.2);sun.position.set(28,42,18);sun.castShadow=true;
+sun.shadow.mapSize.set(2048,2048);sun.shadow.camera.left=-35;sun.shadow.camera.right=35;sun.shadow.camera.top=35;sun.shadow.camera.bottom=-35;
+scene.add(sun);
+let house=new THREE.Group();scene.add(house);
+function resize(){const w=holder.clientWidth,h=holder.clientHeight;renderer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix()}
+new ResizeObserver(resize).observe(holder);resize();
+(function loop(){requestAnimationFrame(loop);controls.update();renderer.render(scene,camera)})();
+
+const MAT={
+  wall:new THREE.MeshStandardMaterial({color:0xfff7ed,roughness:.9}),
+  trim:new THREE.MeshStandardMaterial({color:0x92400e,roughness:.7}),
+  glass:new THREE.MeshStandardMaterial({color:0x7dd3fc,roughness:.15,metalness:.1,transparent:true,opacity:.65}),
+  door:new THREE.MeshStandardMaterial({color:0x7c2d12,roughness:.65}),
+  roof:new THREE.MeshStandardMaterial({color:0xb45309,roughness:.85}),
+  slab:new THREE.MeshStandardMaterial({color:0xd6d3d1,roughness:.95}),
+  ground:new THREE.MeshStandardMaterial({color:0x86c06c,roughness:1}),
+  road:new THREE.MeshStandardMaterial({color:0x57534e,roughness:1}),
+};
+function box(parent,w,h,d,x,y,z,mat,name){
+  const m=new THREE.Mesh(new THREE.BoxGeometry(Math.max(w,.01),Math.max(h,.01),Math.max(d,.01)),mat);
+  m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;if(name)m.name=name;parent.add(m);return m;
+}
+/* Wall along local X from -len/2..len/2 with openings [{c,w,bottom,top}] */
+function wallRun(parent,len,h,thick,openings,mat){
+  const g=new THREE.Group();const cuts=[-len/2,...openings.flatMap(o=>[o.c-o.w/2,o.c+o.w/2]),len/2].sort((a,b)=>a-b);
+  for(let i=0;i<cuts.length-1;i++){
+    const a=cuts[i],b=cuts[i+1];if(b-a<0.02)continue;const mid=(a+b)/2;
+    const op=openings.find(o=>mid>o.c-o.w/2&&mid<o.c+o.w/2);
+    if(!op){box(g,b-a,h,thick,mid,h/2,0,mat)}
+    else{
+      if(op.bottom>0.02)box(g,b-a,op.bottom,thick,mid,op.bottom/2,0,mat);
+      if(h-op.top>0.02)box(g,b-a,h-op.top,thick,mid,(h+op.top)/2,0,mat);
+    }
+  }
+  parent.add(g);return g;
+}
+function labelSprite(text){
+  const cv=document.createElement('canvas');cv.width=512;cv.height=128;const c=cv.getContext('2d');
+  c.fillStyle='rgba(15,23,42,.88)';c.beginPath();c.roundRect(56,24,400,80,24);c.fill();
+  c.fillStyle='#fff';c.font='bold 44px system-ui';c.textAlign='center';c.textBaseline='middle';
+  c.fillText(text,256,66,380);
+  const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),transparent:true,depthTest:false}));
+  sp.scale.set(3.2,.8,1);return sp;
+}
+function furniture(g,r,cx,cz,y,u){
+  const W=r.w*u,D=r.d*u;const wood=new THREE.MeshStandardMaterial({color:0x9a3412,roughness:.8});
+  const cloth=new THREE.MeshStandardMaterial({color:0x2563eb,roughness:.9});
+  const white=new THREE.MeshStandardMaterial({color:0xf8fafc,roughness:.6});
+  if(r.type==='Bedroom'){
+    box(g,Math.min(1.6,W*.55),.45,Math.min(2.1,D*.6),cx-W*.18,y+.25,cz,cloth,'Bed');
+    box(g,Math.min(1.5,W*.5),.16,.45,cx-W*.18,y+.55,cz-Math.min(2.1,D*.6)/2+.28,white,'Pillow');
+    box(g,.9,1.9,.5,cx+W/2-.55,y+.95,cz-D/2+.4,wood,'Wardrobe');
+  }else if(r.type==='Living'||r.type==='Hall'){
+    box(g,Math.min(2.2,W*.6),.75,.85,cx,y+.4,cz+D*.22,cloth,'Sofa');
+    box(g,Math.min(1.8,W*.5),.9,.12,cx,y+.75,cz-D/2+.25,new THREE.MeshStandardMaterial({color:0x111827}),'TV');
+    box(g,1.1,.35,.6,cx,y+.2,cz,wood,'Table');
+  }else if(r.type==='Kitchen'){
+    box(g,W*.85,.9,.65,cx,y+.45,cz-D/2+.45,white,'Kitchen counter');
+    box(g,.7,1.7,.65,cx-W/2+.5,y+.85,cz+D/2-.5,new THREE.MeshStandardMaterial({color:0xcbd5e1,metalness:.3,roughness:.4}),'Fridge');
+  }else if(r.type==='Bathroom'){
+    box(g,.65,.45,.9,cx-W/2+.5,y+.25,cz,white,'WC');
+    box(g,Math.min(1.6,W*.6),.55,.75,cx+W*.12,y+.3,cz+D/2-.55,new THREE.MeshStandardMaterial({color:0xe0f2fe}),'Bath');
+  }else if(r.type==='Balcony'){
+    for(let i=0;i<5;i++){const px=cx-W/2+.4+i*(W-.8)/4;const pot=new THREE.Mesh(new THREE.CylinderGeometry(.18,.14,.3,10),new THREE.MeshStandardMaterial({color:0xb45309}));pot.position.set(px,y+.15,cz+D/2-.4);pot.castShadow=true;g.add(pot);
+      const leaf=new THREE.Mesh(new THREE.SphereGeometry(.3,10,8),new THREE.MeshStandardMaterial({color:0x16a34a}));leaf.position.set(px,y+.55,cz+D/2-.4);leaf.castShadow=true;g.add(leaf)}
+  }else if(r.type==='Parking'){
+    box(g,Math.min(1.8,W*.5),.55,Math.min(4,D*.7),cx,y+.45,cz,new THREE.MeshStandardMaterial({color:0xdc2626,metalness:.4,roughness:.35}),'Car');
+    box(g,Math.min(1.6,W*.45),.5,Math.min(2,D*.38),cx,y+.95,cz,new THREE.MeshStandardMaterial({color:0x1e293b,metalness:.3,roughness:.3}),'Car cabin');
+  }
+}
+function build3D(){
+  if(!state)return;
+  scene.remove(house);
+  house.traverse(o=>{if(o.geometry)o.geometry.dispose()});
+  house=new THREE.Group();house.name=state.name||'House Plan 3D';scene.add(house);
+  const u=unitM(),PW=state.plotW*u,PD=state.plotD*u,H=state.wallH*u;
+  const ground=new THREE.Mesh(new THREE.CircleGeometry(Math.max(PW,PD)*1.12,48),MAT.ground);
+  ground.rotation.x=-Math.PI/2;ground.position.set(PW/2,-.03,PD/2);ground.receiveShadow=true;house.add(ground);
+  box(house,PW+1.2,.12,PD+1.2,PW/2,-.01,PD/2,MAT.slab,'Plot slab');
+  box(house,PW+6,.04,3.2,PW/2,.01,PD+2.6,MAT.road,'Road');
+  const floorH=H+0.25;
+  for(let f=1;f<=state.floors;f++){
+    const y=(f-1)*floorH+(state.explode||0)*(f-1)*1.4;
+    if(f>1)box(house,PW,.22,PD,PW/2,y-.11,PD/2,MAT.slab,'Floor '+f+' slab');
+    state.rooms.filter(r=>r.floor===f).forEach(r=>{
+      const x=r.x*u,z=r.z*u,W=r.w*u,D=r.d*u,cx=x+W/2,cz=z+D/2;
+      const floorMat=new THREE.MeshStandardMaterial({color:new THREE.Color(r.color),roughness:.95});
+      box(house,W,.07,D,cx,y+.035,cz,floorMat,r.name+' floor');
+      const wallMat=new THREE.MeshStandardMaterial({color:new THREE.Color(r.color).lerp(new THREE.Color(0xffffff),.72),roughness:.92});
+      const t=.13,doorW=Math.min(.95,W*.4),doorH=Math.min(2.1,H*.82);
+      // south wall (doors)
+      const doorOps=[];for(let i=0;i<r.doors;i++){const c=r.doors===1?0:-W/4+i*(W/2);doorOps.push({c,w:doorW,bottom:0,top:doorH})}
+      const sw=wallRun(house,W,H,t,doorOps,wallMat);sw.position.set(cx,y,z+D);
+      doorOps.forEach(o=>{const d=box(house,o.w-.06,doorH-.04,.06,cx+o.c,y+doorH/2,z+D,MAT.door,r.name+' door');d.rotation.y=.5});
+      // north wall (windows)
+      const winOps=[];const nw=Math.min(r.windows,4);
+      for(let i=0;i<nw;i++){const c=nw===1?0:-W/2+W*(i+1)/(nw+1);winOps.push({c,w:Math.min(1.2,W*.3),bottom:H*.38,top:H*.78})}
+      const nwall=wallRun(house,W,H,t,winOps,wallMat);nwall.position.set(cx,y,z);
+      winOps.forEach(o=>box(house,o.w,H*.4,.05,cx+o.c,y+H*.58,z,MAT.glass,r.name+' window'));
+      // west + east walls (extra windows on east)
+      const ww=wallRun(house,D,H,t,[],wallMat);ww.rotation.y=Math.PI/2;ww.position.set(x,y,cz);
+      const ewOps=[];const ew=Math.max(0,r.windows-4);
+      for(let i=0;i<ew;i++){const c=ew===1?0:-D/2+D*(i+1)/(ew+1);ewOps.push({c,w:Math.min(1.1,D*.3),bottom:H*.38,top:H*.78})}
+      const ewall=wallRun(house,D,H,t,ewOps,wallMat);ewall.rotation.y=Math.PI/2;ewall.position.set(x+W,y,cz);
+      ewOps.forEach(o=>box(house,.05,H*.4,o.w,x+W,y+H*.58,cz-o.c,MAT.glass,r.name+' window'));
+      if(state.furniture)furniture(house,r,cx,cz,y,u);
+      if(state.labels){const sp=labelSprite(r.name);sp.position.set(cx,y+H+.55,cz);house.add(sp)}
+    });
+    if(f<state.floors){ // simple staircase block
+      for(let i=0;i<8;i++)box(house,1.1,.22,.32,PW-1.0,y+.12+i*(floorH/8),1.2+i*.34,MAT.trim,'Stairs');
+    }
+  }
+  if(state.roof){
+    const topY=(state.floors-1)*floorH+(state.explode||0)*(state.floors-1)*1.4+H;
+    box(house,PW+.7,.28,PD+.7,PW/2,topY+.14,PD/2,MAT.roof,'Roof slab');
+    box(house,PW*.55,1.1,PD*.4,PW/2,topY+.85,PD/2,new THREE.MeshStandardMaterial({color:0xffedd5,roughness:.9}),'Roof room');
+    const tank=new THREE.Mesh(new THREE.CylinderGeometry(.75,.75,1.1,20),new THREE.MeshStandardMaterial({color:0x111827,roughness:.6}));
+    tank.position.set(PW*.82,topY+.85,PD*.2);tank.castShadow=true;tank.name='Water tank';house.add(tank);
+  }
+  // trees
+  [[-2.2,PD*.25],[PW+2.2,PD*.7],[-2.2,PD*.85]].forEach(([tx,tz])=>{
+    const trunk=new THREE.Mesh(new THREE.CylinderGeometry(.14,.18,1.6,8),MAT.trim);trunk.position.set(tx,.8,tz);trunk.castShadow=true;house.add(trunk);
+    const crown=new THREE.Mesh(new THREE.SphereGeometry(1.25,14,12),new THREE.MeshStandardMaterial({color:0x22c55e,roughness:1}));
+    crown.position.set(tx,2.5,tz);crown.castShadow=true;house.add(crown);
+  });
+  controls.target.set(PW/2,H*.45,PD/2);
+}
+function setCam(kind){
+  const u=unitM(),PW=state.plotW*u,PD=state.plotD*u,H=state.wallH*u,dist=Math.max(PW,PD)*1.35+8;
+  if(kind==='top')camera.position.set(PW/2,dist*1.25,PD/2+.01);
+  else if(kind==='front')camera.position.set(PW/2,H*.75,PD+dist*.85);
+  else camera.position.set(PW/2+dist*.72,dist*.62,PD/2+dist*.82);
+  controls.target.set(PW/2,H*.42,PD/2);controls.syncFromCamera();controls.update();
+}
+document.querySelectorAll('[data-cam]').forEach(b=>b.onclick=()=>setCam(b.dataset.cam));
+$('walkBtn').onclick=()=>{
+  const r=state.rooms[0];if(!r)return;const u=unitM();
+  camera.position.set((r.x+r.w/2)*u,1.65,(r.z+r.d-.6)*u);
+  controls.target.set((r.x+r.w/2)*u,1.4,(r.z+1)*u);controls.syncFromCamera();controls.update();
+  $('viewStatus').textContent='Inside view: drag slowly to look around '+r.name+'. Press 3D view to go back outside.';
+};
+$('shotBtn').onclick=()=>{
+  renderer.render(scene,camera);
+  renderer.domElement.toBlob(b=>{downloadBlob(b,(state.name||'house-plan-3d').replace(/[^\w-]+/g,'-')+'-screenshot.png');
+    $('viewStatus').textContent='Screenshot downloaded free. Share it with family or your mistri.'},'image/png');
+};
+
+
+/* ---------- paid model download (₹100, server-verified) ---------- */
+const PAY_SERVER='https://god-ai-server.onrender.com';
+let payBusy=false;
+function payStatus(msg){$('payStatus').innerHTML=msg}
+function loadCheckout(cb){
+  if(window.Razorpay)return cb();
+  const s=document.createElement('script');s.src='https://checkout.razorpay.com/v1/checkout.js';
+  s.onload=cb;s.onerror=()=>{payBusy=false;$('payBtn').disabled=false;payStatus('The secure payment page did not load. Check internet and try again. No money was charged.')};
+  document.head.appendChild(s);
+}
+$('payBtn').onclick=async()=>{
+  if(payBusy)return;
+  if(isUnlocked()){payStatus('✅ Already unlocked for this exact plan. Use the GLB / OBJ buttons.');return}
+  const email=$('payEmail').value.trim().toLowerCase();
+  if(email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){payStatus('Please enter a valid email, or leave it empty. No money was charged.');return}
+  payBusy=true;$('payBtn').disabled=true;
+  const fp=fingerprint();
+  payStatus('Creating your secure ₹100 order… (server may take up to a minute to wake up)');
+  try{
+    const res=await fetch(PAY_SERVER+'/api/payments/create-order',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({product:'house_plan_download',email:email||undefined})});
+    const order=await res.json().catch(()=>({}));
+    if(res.status!==200||!order.orderId||!order.keyId)throw new Error(order.message||'Order did not start. No money was charged. Please try again in a little while.');
+    if(order.amount!==10000)throw new Error('Order amount did not match ₹100. Payment stopped. No money was charged.');
+    loadCheckout(()=>{
+      const checkout=new Razorpay({key:order.keyId,order_id:order.orderId,amount:order.amount,currency:'INR',
+        name:'House Plan 3D',description:'3D model download (GLB + OBJ) — one house plan',
+        prefill:{email:email||undefined},notes:{product:'house_plan_download',plan:fp},theme:{color:'#d97706'},
+        handler:async payment=>{
+          payStatus('Payment received. Verifying on server…');
+          try{
+            const vr=await fetch(PAY_SERVER+'/api/payments/verify',{method:'POST',headers:{'Content-Type':'application/json'},
+              body:JSON.stringify({razorpay_order_id:payment.razorpay_order_id||order.orderId,
+                razorpay_payment_id:payment.razorpay_payment_id,razorpay_signature:payment.razorpay_signature})});
+            const vd=await vr.json().catch(()=>({}));
+            if(vr.status===200&&vd.verified&&vd.downloadUnlocked){
+              unlockedFor=fp;
+              localStorage.setItem('housePlan3d:unlock',JSON.stringify({fp,paymentId:payment.razorpay_payment_id,at:new Date().toISOString()}));
+              refreshLock();
+              payStatus('✅ Payment verified. Download unlocked for this exact plan. Payment ID: '+escapeHtml(payment.razorpay_payment_id||'')+' — keep it safe.');
+            }else payStatus('Payment was received but verification did not complete. Keep this Payment ID and contact support: '+escapeHtml(payment.razorpay_payment_id||''));
+          }catch(e){payStatus('Payment was received but the server could not be reached for verification. Keep this Payment ID and contact support: '+escapeHtml(payment.razorpay_payment_id||''))}
+          payBusy=false;$('payBtn').disabled=false;
+        },
+        modal:{ondismiss:()=>{payBusy=false;$('payBtn').disabled=false;payStatus('Payment window closed. Download is still locked. No payment was completed.')}}});
+      checkout.on('payment.failed',()=>{payBusy=false;$('payBtn').disabled=false;payStatus('Payment failed or was cancelled. Download is still locked. You can try again.')});
+      checkout.open();
+    });
+  }catch(e){payBusy=false;$('payBtn').disabled=false;payStatus(escapeHtml(e.message||'Payment server is waking up. Wait a minute and try again. No money was charged.'))}
+};
+/* Built-in OBJ + GLB exporters (meshes only, world transforms baked) */
+function collectMeshes(root){
+  root.updateMatrixWorld(true);const out=[];
+  root.traverse(o=>{
+    if(!o.isMesh||!o.geometry||!o.geometry.attributes.position)return;
+    const g=o.geometry.index?o.geometry.toNonIndexed():o.geometry;
+    const pos=g.attributes.position,nor=g.attributes.normal;
+    const nm=new THREE.Matrix3().getNormalMatrix(o.matrixWorld);
+    const P=new Float32Array(pos.count*3),N=new Float32Array(pos.count*3);
+    const v=new THREE.Vector3(),nv=new THREE.Vector3();
+    for(let i=0;i<pos.count;i++){
+      v.fromBufferAttribute(pos,i).applyMatrix4(o.matrixWorld);P.set([v.x,v.y,v.z],i*3);
+      if(nor){nv.fromBufferAttribute(nor,i).applyMatrix3(nm).normalize();N.set([nv.x,nv.y,nv.z],i*3)}
+      else N.set([0,1,0],i*3);
+    }
+    const col=o.material&&o.material.color?o.material.color:new THREE.Color(0xcccccc);
+    out.push({name:(o.name||'part').replace(/[^\w -]/g,''),P,N,color:[col.r,col.g,col.b],
+      opacity:o.material&&o.material.transparent?o.material.opacity:1});
+  });
+  return out;
+}
+function exportOBJ(root){
+  let out='# House Plan 3D model\n# Units: metres\n',base=1;
+  collectMeshes(root).forEach(m=>{
+    out+='o '+m.name+'\n';
+    for(let i=0;i<m.P.length;i+=3)out+=`v ${m.P[i].toFixed(4)} ${m.P[i+1].toFixed(4)} ${m.P[i+2].toFixed(4)}\n`;
+    for(let i=0;i<m.N.length;i+=3)out+=`vn ${m.N[i].toFixed(4)} ${m.N[i+1].toFixed(4)} ${m.N[i+2].toFixed(4)}\n`;
+    for(let i=0;i<m.P.length/3;i+=3)out+=`f ${base+i}//${base+i} ${base+i+1}//${base+i+1} ${base+i+2}//${base+i+2}\n`;
+    base+=m.P.length/3;
+  });
+  return out;
+}
+function exportGLB(root){
+  const meshes=collectMeshes(root);
+  const chunks=[];let offset=0;const bufferViews=[],accessors=[],materials=[],gltfMeshes=[],nodes=[];
+  const pad4=n=>(4-(n%4))%4;
+  function addBuffer(arr,target){
+    const bytes=new Uint8Array(arr.buffer,arr.byteOffset,arr.byteLength);
+    const view=bufferViews.length;
+    bufferViews.push({buffer:0,byteOffset:offset,byteLength:bytes.byteLength,...(target?{target}:{})});
+    chunks.push(bytes);offset+=bytes.byteLength;
+    const pad=pad4(offset);if(pad){chunks.push(new Uint8Array(pad));offset+=pad}
+    return view;
+  }
+  meshes.forEach((m,mi)=>{
+    const count=m.P.length/3;
+    const idx=new Uint32Array(count);for(let i=0;i<count;i++)idx[i]=i;
+    const min=[Infinity,Infinity,Infinity],max=[-Infinity,-Infinity,-Infinity];
+    for(let i=0;i<m.P.length;i++){const a=i%3;min[a]=Math.min(min[a],m.P[i]);max[a]=Math.max(max[a],m.P[i])}
+    const pAcc=accessors.length;
+    accessors.push({bufferView:addBuffer(m.P,34962),componentType:5126,count,type:'VEC3',min,max});
+    accessors.push({bufferView:addBuffer(m.N,34962),componentType:5126,count,type:'VEC3'});
+    accessors.push({bufferView:addBuffer(idx,34963),componentType:5125,count,type:'SCALAR'});
+    materials.push({name:m.name,pbrMetallicRoughness:{baseColorFactor:[m.color[0],m.color[1],m.color[2],m.opacity],metallicFactor:0,roughnessFactor:.9},
+      ...(m.opacity<1?{alphaMode:'BLEND'}:{})});
+    gltfMeshes.push({name:m.name,primitives:[{attributes:{POSITION:pAcc,NORMAL:pAcc+1},indices:pAcc+2,material:mi}]});
+    nodes.push({name:m.name,mesh:mi});
+  });
+  const gltf={asset:{version:'2.0',generator:'House Plan 3D'},scene:0,scenes:[{nodes:nodes.map((_,i)=>i)}],
+    nodes,meshes:gltfMeshes,materials,accessors,bufferViews,buffers:[{byteLength:offset}]};
+  const json=new TextEncoder().encode(JSON.stringify(gltf));
+  const jsonPad=pad4(json.length),binPad=pad4(offset);
+  const total=12+8+json.length+jsonPad+8+offset+binPad;
+  const out=new ArrayBuffer(total),dv=new DataView(out),u8=new Uint8Array(out);
+  dv.setUint32(0,0x46546C67,true);dv.setUint32(4,2,true);dv.setUint32(8,total,true);
+  dv.setUint32(12,json.length+jsonPad,true);dv.setUint32(16,0x4E4F534A,true);
+  u8.set(json,20);for(let i=0;i<jsonPad;i++)u8[20+json.length+i]=0x20;
+  const binStart=20+json.length+jsonPad;
+  dv.setUint32(binStart,offset+binPad,true);dv.setUint32(binStart+4,0x004E4942,true);
+  let at=binStart+8;chunks.forEach(c=>{u8.set(c,at);at+=c.byteLength});
+  return out;
+}
+function exportModel(kind){
+  if(!isUnlocked()){
+    payStatus('<span class="lockNote">🔒 Model download is locked.</span> Pay ₹100 above to unlock GLB + OBJ for this exact plan. Screenshot is free.');
+    $('price').scrollIntoView({behavior:'smooth',block:'center'});return;
+  }
+  const base=(state.name||'house-plan-3d').replace(/[^\w-]+/g,'-');
+  // export a clean copy without label sprites / ground helpers kept simple
+  const prevLabels=state.labels;
+  if(kind==='obj'){
+    const text=exportOBJ(house);
+    downloadBlob(new Blob([text],{type:'text/plain'}),base+'.obj');
+    payStatus('✅ OBJ model downloaded. Import it in Blender / SketchUp / Unity.');
+  }else{
+    try{
+      const buf=exportGLB(house);
+      downloadBlob(new Blob([buf],{type:'model/gltf-binary'}),base+'.glb');
+      payStatus('✅ GLB model downloaded. Import it in Blender / SketchUp / Unity.');
+    }catch(err){payStatus('GLB export failed: '+escapeHtml(err.message||err))}
+  }
+}
+$('glbBtn').onclick=()=>exportModel('glb');
+$('objBtn').onclick=()=>exportModel('obj');
+
+/* ---------- init ---------- */
+try{
+  const u=JSON.parse(localStorage.getItem('housePlan3d:unlock')||'null');
+  if(u&&u.fp)unlockedFor=u.fp;
+}catch(e){}
+state=samplePlan();selectedId=state.rooms[0].id;
+syncControls();setCam('iso');
+window.__housePlan3d={get state(){return state},fingerprint,isUnlocked,exportModel,
+  setUnlockedForTest(fp){unlockedFor=fp;refreshLock()}};
+</script>
+</body>
+</html>
