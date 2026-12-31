@@ -28,3 +28,6 @@ Web equivalents of the features listed by Bndrwe/bob, added to House Plan 3D wit
 
 ## Preview before publish
 This work is on `preview/bob-upgrade`. Do not merge to `main` until the preview is approved.
+
+## Full building model
+Compound wall and gate with lamps, driveway and steps, plinth, main door, porch canopy and columns, name plate, facade windows with frames/sills/shutters on every floor, balcony railing (multi-floor), parapet, water tank, solar panels, AC units, external staircase, trees, hedges and a car. Toggle: **Full building** (on by default), scaled to match the house model in feet or metres.
